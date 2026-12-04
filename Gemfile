@@ -56,6 +56,7 @@ gem "sassc-rails"
 gem "kramdown"
 gem "rouge"
 gem "kramdown-parser-gfm"
+gem "neighbor"
 
 group :development, :test do
   gem "dotenv-rails"
